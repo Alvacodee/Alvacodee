@@ -14,13 +14,13 @@
 
 ---
 
-I'm a Computer Science student at Institut Teknologi Bandung, fascinated by the intersection of Software Engineering, SRE and AI/ML.
+<!-- I'm a Computer Science student at Institut Teknologi Bandung, fascinated by the intersection of Software Engineering, SRE and AI/ML.
  
 I believe powerful AI deserves a robust foundation. My current focus is mastering Software Engineering fundamentals, SRE,  from system design to production-ready code, so that intelligent models live inside systems that are not just smart, but truly reliable.
  
 When I'm not building, you'll find me in community, competition, writing about what I find interesting, going deep into a rabbit hole I didn't plan to enter, or exploring ideas at the edge of what I know.
  
-Always happy to connect with people building meaningful things.
+Always happy to connect with people building meaningful things. -->
 
 ---
 <div align= "center">
@@ -147,7 +147,7 @@ Always happy to connect with people building meaningful things.
 
 ## Active Course
 
-`Web Application Development` · `Parallel and Distributed Systems` · `Database System` · `Information System` · `Human-Computer Interaction` · `Artificial Intelligence`
+`Mobile Application Development` · `Software Project` · `Machine Learning` · `English` · `Domain-Specific Computation` · `Artificial Intelligence`
 
 </div>
 
