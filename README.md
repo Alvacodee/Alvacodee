@@ -147,7 +147,7 @@ Always happy to connect with people building meaningful things. -->
 
 ## Active Course
 
-`Mobile Application Development` · `Software Project` · `Machine Learning` · `English` · `Domain-Specific Computation` · `Artificial Intelligence`
+`Mobile Application Development` · `Software Project` · `Machine Learning` · `English` · `Domain-Specific Computation`
 
 </div>
 
