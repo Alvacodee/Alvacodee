@@ -12,7 +12,7 @@
 
 </div>
 
----
+<!-- --- -->
 
 <!-- I'm a Computer Science student at Institut Teknologi Bandung, fascinated by the intersection of Software Engineering, SRE and AI/ML.
  
@@ -22,7 +22,7 @@ When I'm not building, you'll find me in community, competition, writing about w
  
 Always happy to connect with people building meaningful things. -->
 
----
+<!-- --- -->
 <div align= "center">
 
 ## Interests
